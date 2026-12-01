@@ -1,0 +1,3 @@
+rule,dropouts found,dropouts missed,false alarms,recall,precision,students flagged
+Default (argmax),189,95,47,0.6654929577464789,0.8008474576271186,236
+Tuned threshold (0.21),234,50,124,0.823943661971831,0.6536312849162011,358

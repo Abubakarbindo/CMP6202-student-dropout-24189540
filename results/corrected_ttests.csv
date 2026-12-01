@@ -1,0 +1,3 @@
+comparison,mean macro-F1 difference,t,p-value,significant at 5%
+Gradient Boosting vs Random Forest,0.006891206025020302,1.0126878587614874,0.3376588930960848,False
+Gradient Boosting vs Logistic Regression,0.014496931938669622,1.2979945717519106,0.22656548804208382,False

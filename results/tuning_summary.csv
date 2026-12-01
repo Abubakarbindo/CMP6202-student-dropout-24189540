@@ -1,0 +1,7 @@
+set,model,default_cv_f1,tuned_cv_f1,gain,settings_tested,best_params
+A,Logistic Regression,0.5708851352582882,0.5747902682814081,0.0039051330231199,20,{'C': np.float64(0.1445)}
+A,Random Forest,0.5730332531201012,0.5870223854996233,0.01398913237952204,30,"{'class_weight': 'balanced', 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 258}"
+A,Gradient Boosting,0.5690881937207377,0.5915864903747646,0.022498296654026917,30,"{'l2_regularization': np.float64(0.016), 'learning_rate': np.float64(0.0263), 'max_features': np.float64(0.3258), 'max_iter': 212, 'max_leaf_nodes': 9, 'min_samples_leaf': 11}"
+B,Logistic Regression,0.6883916813456589,0.6891809861625576,0.0007893048168987615,20,{'C': np.float64(3.4703)}
+B,Random Forest,0.6895418564614919,0.6930609398114407,0.0035190833499487706,30,"{'class_weight': 'balanced', 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 258}"
+B,Gradient Boosting,0.6905591378002107,0.7066131845295017,0.016054046729291005,30,"{'l2_regularization': np.float64(0.0028), 'learning_rate': np.float64(0.0217), 'max_features': np.float64(0.599), 'max_iter': 215, 'max_leaf_nodes': 20, 'min_samples_leaf': 12}"
