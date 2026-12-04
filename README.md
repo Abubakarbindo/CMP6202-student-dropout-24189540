@@ -48,6 +48,7 @@ Then run all cells. A full run takes roughly 10–25 minutes, depending on CPU c
 * The data is split **80/20, stratified by outcome**, *before* any exploration; EDA uses the training set only.
 * All pre-processing (imputation, scaling, one-hot encoding with rare-category grouping) is inside scikit-learn `Pipeline`s, so it is fitted on training folds only. This prevents data leakage.
 * Re-running the notebook regenerates every figure in `figures/` and every table in `results/`.
+* The saved model in `models/` was created using scikit-learn 1.9.1. To load it, use the compatible environment specified in `requirements-exact.txt`. Alternatively, rerun the notebook, which retrains and saves the model using the installed package versions.
 
 ## Method summary
 1. **Data audit and cleaning:** fixed a hidden tab/BOM in the headers and a misspelt column. Treated structurally-missing zero grades (students enrolled in no units) as missing, with an indicator flag. Grouped rare levels of high-cardinality coded categories.
